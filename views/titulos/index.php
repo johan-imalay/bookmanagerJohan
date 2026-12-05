@@ -25,6 +25,7 @@
                             <th>titulo</th>
                             <th>tipo</th>
                             <th>id_pub</th>
+                            <th>Editorial</th>
                             <th>precio</th>
                             <th>avance</th>
                             <th>total_ventas</th>
@@ -41,6 +42,7 @@
                             <td><?= $titulo['titulo'] ?></td>
                             <td><?= $titulo['tipo'] ?></td>
                             <td><?= $titulo['id_pub'] ?></td>
+                            <td><?= $titulo['nombre_pub'] ?></td>
                             <td><?= $titulo['precio'] ?></td>
                             <td><?= $titulo['avance'] ?></td>
                             <td><?= $titulo['total_ventas'] ?></td>
