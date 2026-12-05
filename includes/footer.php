@@ -10,7 +10,7 @@
                 <a class="social-link rounded-circle text-white mr-3" href="https://x.com/"><i class="icon-social-twitter"></i></a>
             </li>
             <li class="list-inline-item">
-                <a class="social-link rounded-circle text-white" href="https://github.com/"><i class="icon-social-github"></i></a>
+                <a class="social-link rounded-circle text-white" href="https://github.com/johan-imalay/bookmanagerJohan.git"><i class="icon-social-github"></i></a>
             </li>
         </ul>
             <p class="text-muted small mb-0">Copyright &copy; Your Website 2023</p>
