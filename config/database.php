@@ -1,10 +1,10 @@
 <?php
 //Clase de conexion PDO.
 class database{
-    private $servidor = 'localhost';
-    private $nameDataBase = 'db_libreria';
-    private $user = 'root';
-    private $password = 'root';
+    private $servidor = 'sql104.infinityfree.com';
+    private $nameDataBase = 'if0_43616909_db_libreria';
+    private $user = 'if0_43616909';
+    private $password = 'Gcm1iA9rf8m44V';
     
     public function getConexion(){
 
